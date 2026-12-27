@@ -23,6 +23,24 @@ def deps do
 end
 ```
 
+### Igniter
+
+If your project uses [Igniter](https://hex.pm/packages/igniter),
+`VintageNetEthernet` can be added along with a network configuration for the
+`"eth0"` interface that uses DHCP by running:
+
+```sh
+mix igniter.install vintage_net_ethernet
+```
+
+The configuration is written to `config/target.exs`. VintageNet's base
+configuration is added if it's missing. If the interface is already configured,
+it's left as it is.
+
+Options:
+
+* `--ethernet-ifname` - the name of the Ethernet interface. Defaults to `eth0`.
+
 ## Using
 
 Wired Ethernet interfaces typically have names like `"eth0"`, `"eth1"`, etc.
